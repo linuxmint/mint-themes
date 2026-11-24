@@ -2310,8 +2310,7 @@ levelbar block.empty {
   border-color: #333339; }
 
 frame {
-  border-radius: 3px;
-  background-color: #2e2e33; }
+  border-radius: 3px; }
 
 frame > border,
 .frame {
