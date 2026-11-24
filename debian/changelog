@@ -1,3 +1,9 @@
+mint-themes (2.4.6) adrien; urgency=medium
+
+  * Fix grey backgrounds in borderless frames
+
+ -- Clement Lefebvre <root@linuxmint.com>  Tue, 24 Nov 2026 11:17:51 +0000
+
 mint-themes (2.4.5) adrien; urgency=medium
 
   [ Michael Webster ]
