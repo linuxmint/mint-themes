@@ -3184,7 +3184,7 @@ button.circular-button,
 // Window Decorations
 //
 decoration {
-  border-radius: 8px 8px 0 0;
+  border-radius: 8px;
   border-width: 0px;
 
   $_wm_border: if($variant=='light', transparentize(black, 0.77), transparentize(black, 0.25));
@@ -3229,7 +3229,7 @@ decoration {
     border-radius: 0;
   }
   // server-side decorations as used by mutter
-  .ssd & { box-shadow: 0 0 0 1px $_wm_border; }
+  .ssd & { border-radius: 8px 8px 0 0; box-shadow: 0 0 0 1px $_wm_border; }
   .ssd &:backdrop { box-shadow: 0 0 0 1px $_wm_border_backdrop; }
   .ssd.maximized &,
   .ssd.maximized &:backdrop { box-shadow: none; }
@@ -3244,8 +3244,6 @@ decoration {
     box-shadow: none;
   }
 
-  messagedialog.csd & { border-radius: 8px; }
-
   .solid-csd & {
     border-radius: 0;
     margin: 0;
@@ -3255,10 +3253,28 @@ decoration {
 }
 
 // The window background is drawn inside the decoration and isn't clipped to
-// its radius, so it needs rounded bottom corners to match.
+// its radius, so it needs rounded bottom corners to match. The padding keeps
+// the content out of the rounded corners so that it can't overhang them.
+window.csd.background,
+dialog.csd.background,
 messagedialog.csd.background {
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
+  padding-bottom: 8px;
+
+  &.maximized,
+  &.fullscreen,
+  &.tiled,
+  &.tiled-top,
+  &.tiled-right,
+  &.tiled-bottom,
+  &.tiled-left,
+  &.popup,
+  &.solid-csd {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding-bottom: 0;
+  }
 }
 
 //

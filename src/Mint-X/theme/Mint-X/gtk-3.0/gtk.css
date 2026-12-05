@@ -3316,7 +3316,7 @@ colorchooser .popover.osd {
  * Window Decorations *
  *********************/
 decoration {
-  border-radius: 6px 6px 0 0;
+  border-radius: 6px;
   border-width: 0px;
   box-shadow: 0 3px 9px 1px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.23);
   margin: 10px; }
@@ -3333,6 +3333,7 @@ decoration {
   .popup decoration {
     box-shadow: none; }
   .ssd decoration {
+    border-radius: 6px 6px 0 0;
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.23); }
   .ssd decoration:backdrop {
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18); }
@@ -3344,8 +3345,6 @@ decoration {
   tooltip.csd decoration {
     border-radius: 5px;
     box-shadow: none; }
-  messagedialog.csd decoration {
-    border-radius: 6px; }
   .solid-csd decoration {
     margin: 0;
     padding: 4px;
@@ -3356,9 +3355,34 @@ decoration {
     .solid-csd decoration:backdrop {
       box-shadow: inset 0 0 0 3px #d6d6d6, inset 0 1px rgba(255, 255, 255, 0.8); }
 
+window.csd.background,
+dialog.csd.background,
 messagedialog.csd.background {
   border-bottom-left-radius: 6px;
-  border-bottom-right-radius: 6px; }
+  border-bottom-right-radius: 6px;
+  padding-bottom: 6px; }
+  window.csd.background.maximized, window.csd.background.fullscreen, window.csd.background.tiled, window.csd.background.tiled-top, window.csd.background.tiled-right, window.csd.background.tiled-bottom, window.csd.background.tiled-left, window.csd.background.popup, window.csd.background.solid-csd,
+  dialog.csd.background.maximized,
+  dialog.csd.background.fullscreen,
+  dialog.csd.background.tiled,
+  dialog.csd.background.tiled-top,
+  dialog.csd.background.tiled-right,
+  dialog.csd.background.tiled-bottom,
+  dialog.csd.background.tiled-left,
+  dialog.csd.background.popup,
+  dialog.csd.background.solid-csd,
+  messagedialog.csd.background.maximized,
+  messagedialog.csd.background.fullscreen,
+  messagedialog.csd.background.tiled,
+  messagedialog.csd.background.tiled-top,
+  messagedialog.csd.background.tiled-right,
+  messagedialog.csd.background.tiled-bottom,
+  messagedialog.csd.background.tiled-left,
+  messagedialog.csd.background.popup,
+  messagedialog.csd.background.solid-csd {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding-bottom: 0; }
 
 button.titlebutton {
   background-color: transparent;

@@ -3804,7 +3804,7 @@ colorchooser .popover.osd { border-radius: 5px; }
  * Window Decorations *
  *********************/
 decoration {
-  border-radius: $window_radius $window_radius 0 0;
+  border-radius: $window_radius;
   // lamefun trick to get rounded borders regardless of CSD use
   border-width: 0px;
 
@@ -3852,7 +3852,7 @@ decoration {
 
   // server-side decorations as used by mutter
   // just doing borders, wm draws actual shadows
-  .ssd & { box-shadow: 0 0 0 1px $_wm_border; }
+  .ssd & { border-radius: $window_radius $window_radius 0 0; box-shadow: 0 0 0 1px $_wm_border; }
   .ssd &:backdrop { box-shadow: 0 0 0 1px $_wm_border_backdrop; }
   .ssd.maximized &,
   .ssd.maximized &:backdrop { box-shadow: none; }
@@ -3868,8 +3868,6 @@ decoration {
     box-shadow: none;
   }
 
-  messagedialog.csd & { border-radius: $window_radius; }
-
   .solid-csd & {
     margin: 0;
     padding: 4px;
@@ -3883,10 +3881,28 @@ decoration {
 }
 
 // The window background is drawn inside the decoration and isn't clipped to
-// its radius, so it needs rounded bottom corners to match.
+// its radius, so it needs rounded bottom corners to match. The padding keeps
+// the content out of the rounded corners so that it can't overhang them.
+window.csd.background,
+dialog.csd.background,
 messagedialog.csd.background {
   border-bottom-left-radius: $window_radius;
   border-bottom-right-radius: $window_radius;
+  padding-bottom: $window_radius;
+
+  &.maximized,
+  &.fullscreen,
+  &.tiled,
+  &.tiled-top,
+  &.tiled-right,
+  &.tiled-bottom,
+  &.tiled-left,
+  &.popup,
+  &.solid-csd {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding-bottom: 0;
+  }
 }
 
 // Window Close button
