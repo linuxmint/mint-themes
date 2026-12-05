@@ -3244,7 +3244,7 @@ decoration {
     box-shadow: none;
   }
 
-  messagedialog.csd & { border-radius: 8px 8px 0 0; }
+  messagedialog.csd & { border-radius: 8px; }
 
   .solid-csd & {
     border-radius: 0;
@@ -3252,6 +3252,13 @@ decoration {
     background-color: $header_bg;
     box-shadow: none;
   }
+}
+
+// The window background is drawn inside the decoration and isn't clipped to
+// its radius, so it needs rounded bottom corners to match.
+messagedialog.csd.background {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
 }
 
 //

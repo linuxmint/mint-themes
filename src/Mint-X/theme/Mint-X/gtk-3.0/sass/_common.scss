@@ -3868,11 +3868,7 @@ decoration {
     box-shadow: none;
   }
 
-  messagedialog.csd & {
-    border-radius: $window_radius;
-    box-shadow: 0 1px 2px transparentize(black, 0.8),
-                0 0 0 1px transparentize($_wm_border, 0.1);
-  }
+  messagedialog.csd & { border-radius: $window_radius; }
 
   .solid-csd & {
     margin: 0;
@@ -3884,6 +3880,13 @@ decoration {
 
     &:backdrop { box-shadow: inset 0 0 0 3px $backdrop_bg_color, inset 0 1px $top_hilight; }
   }
+}
+
+// The window background is drawn inside the decoration and isn't clipped to
+// its radius, so it needs rounded bottom corners to match.
+messagedialog.csd.background {
+  border-bottom-left-radius: $window_radius;
+  border-bottom-right-radius: $window_radius;
 }
 
 // Window Close button

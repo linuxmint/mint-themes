@@ -2951,12 +2951,16 @@ decoration {
     border-radius: 5px;
     box-shadow: none; }
   messagedialog.csd decoration {
-    border-radius: 8px 8px 0 0; }
+    border-radius: 8px; }
   .solid-csd decoration {
     border-radius: 0;
     margin: 0;
     background-color: #222226;
     box-shadow: none; }
+
+messagedialog.csd.background {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px; }
 
 headerbar.default-decoration button.titlebutton,
 .titlebar.default-decoration button.titlebutton {
