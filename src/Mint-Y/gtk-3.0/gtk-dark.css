@@ -2951,7 +2951,7 @@ decoration {
     border-radius: 5px;
     box-shadow: none; }
   messagedialog.csd decoration {
-    border-radius: 8px; }
+    border-radius: 8px 8px 0 0; }
   .solid-csd decoration {
     border-radius: 0;
     margin: 0;

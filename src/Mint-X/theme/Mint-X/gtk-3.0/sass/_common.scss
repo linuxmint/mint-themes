@@ -3868,12 +3868,6 @@ decoration {
     box-shadow: none;
   }
 
-  messagedialog.csd & {
-    border-radius: $window_radius;
-    box-shadow: 0 1px 2px transparentize(black, 0.8),
-                0 0 0 1px transparentize($_wm_border, 0.1);
-  }
-
   .solid-csd & {
     margin: 0;
     padding: 4px;
