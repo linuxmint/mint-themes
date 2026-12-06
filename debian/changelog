@@ -1,3 +1,9 @@
+mint-themes (2.4.8) adrien; urgency=medium
+
+  * dialogs: Fix bottom corners
+
+ -- Clement Lefebvre <root@linuxmint.com>  Sun, 06 Dec 2026 10:21:38 +0000
+
 mint-themes (2.4.7) adrien; urgency=medium
 
   * cinnamon panel_bg: Don't apply the same color mix for Orange
