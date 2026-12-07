@@ -1,3 +1,10 @@
+mint-themes (2.4.9) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * Mint-Y/gtk3: Add theme_unfocused_selected_bg|fg_color
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 07 Dec 2026 14:21:04 +0000
+
 mint-themes (2.4.8) adrien; urgency=medium
 
   * dialogs: Fix bottom corners
