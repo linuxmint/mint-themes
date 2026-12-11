@@ -541,7 +541,7 @@ StScrollBar {
     -natural-hpadding: 6px;
     -minimum-hpadding: 2px;
     font-weight: bold;
-    color: green;
+    color: $panel_fg;
     transition-duration: 100;
 
     &:hover {}
