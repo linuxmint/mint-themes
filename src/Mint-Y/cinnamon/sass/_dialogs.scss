@@ -221,9 +221,19 @@ $osd_radius: 20px;
   .dialog-list-scrollview { max-height: 200px; }
   .dialog-list-box {
     spacing: 1em;
+    border-radius: $radius;
 
     .dialog-list-item {
       spacing: 1em;
+      border-radius: $radius;
+      padding: $base_padding $base_padding * 2;
+      transition-duration: 100ms;
+
+      &:hover { background-color: $bg_color3; }
+      &:selected {
+        color: $selected_fg_color;
+        background-color: $accent_color;
+      }
 
       .dialog-list-item-title { font-weight: bold; }
       .dialog-list-item-description {
@@ -354,6 +364,50 @@ $osd_radius: 20px;
     // the label to be the normal color when there are
     // not multiple users
     &:insensitive { color: $fg_color; }
+  }
+}
+
+// Shared grouped-list style for autorun and processes dialogs
+%grouped-dialog-list {
+  .dialog-list-box {
+    background-color: $bg_color2;
+    spacing: 0;
+
+    .dialog-list-item {
+      border-radius: 0;
+
+      &:first-child { border-radius: $radius $radius 0 0; }
+      &:last-child { border-radius: 0 0 $radius $radius; }
+    }
+  }
+}
+
+.processes-dialog {
+  .dialog-content-box {
+    .dialog-list { @extend %grouped-dialog-list; }
+  }
+}
+
+.autorun-dialog {
+  min-width: 30em;
+
+  .dialog-content-box {
+    margin-top: $base_margin;
+    margin-bottom: $base_margin * 3;
+    spacing: $base_margin * 3;
+    max-width: 28em;
+
+    .dialog-list { @extend %grouped-dialog-list; }
+
+    .autorun-dialog-heading {
+      @extend %title_2;
+      text-align: center;
+    }
+
+    .autorun-dialog-subheading {
+      @extend %title_4;
+      text-align: center;
+    }
   }
 }
 
