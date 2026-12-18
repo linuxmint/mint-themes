@@ -1048,3 +1048,45 @@ EvWindow .content-view .view:focus:selected {
       }
   }
 }
+
+//
+// LibreOffice
+//
+
+// Menubar container (next to the drawing area), around the close button
+window > grid > widget:first-child + grid:last-child {
+  background-color: opacify($header_bg, 1);
+}
+
+// Tabbed UI: real notebooks in a window aren't between siblings and have .frame
+window > notebook:not(:first-child):not(:last-child):not(.frame) {
+  background-color: $base_color;
+  border-style: solid;
+  border-width: 0 0 1px 0;
+  border-color: $_lo_separator_color;
+}
+
+// Tabbed UI: real notebook headers never have .frame
+notebook > header.frame {
+  background-color: opacify($header_bg, 1);
+  border: none;
+  border-radius: 0;
+  box-shadow: inset 0 -1px $_lo_separator_color;
+
+  > tabs > tab {
+    border-color: transparent;
+    border-radius: 0;
+    box-shadow: none;
+
+    &:hover:not(:checked) {
+      background-color: transparentize($opposite, 0.95);
+      border-color: transparent;
+      box-shadow: none;
+    }
+
+    &:checked {
+      background-color: $base_color;
+      border-color: $_lo_separator_color;
+    }
+  }
+}
