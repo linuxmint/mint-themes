@@ -3881,14 +3881,12 @@ decoration {
 }
 
 // The window background is drawn inside the decoration and isn't clipped to
-// its radius, so it needs rounded bottom corners to match. The padding keeps
-// the content out of the rounded corners so that it can't overhang them.
+// its radius, so it needs rounded bottom corners to match.
 window.csd.background,
 dialog.csd.background,
 messagedialog.csd.background {
   border-bottom-left-radius: $window_radius;
   border-bottom-right-radius: $window_radius;
-  padding-bottom: $window_radius;
 
   &.maximized,
   &.fullscreen,
@@ -3901,8 +3899,13 @@ messagedialog.csd.background {
   &.solid-csd {
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
-    padding-bottom: 0;
   }
+}
+
+// GtkWindow ignores padding, so the content gets a margin to keep it out of the
+// rounded corners.
+.csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) {
+  > box:not(.titlebar), > grid, > stack, > paned, > notebook, > scrolledwindow { margin-bottom: $window_radius; }
 }
 
 // Window Close button

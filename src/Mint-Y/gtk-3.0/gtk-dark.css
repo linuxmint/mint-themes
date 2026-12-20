@@ -2961,8 +2961,7 @@ window.csd.background,
 dialog.csd.background,
 messagedialog.csd.background {
   border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
-  padding-bottom: 8px; }
+  border-bottom-right-radius: 8px; }
   window.csd.background.maximized, window.csd.background.fullscreen, window.csd.background.tiled, window.csd.background.tiled-top, window.csd.background.tiled-right, window.csd.background.tiled-bottom, window.csd.background.tiled-left, window.csd.background.popup, window.csd.background.solid-csd,
   dialog.csd.background.maximized,
   dialog.csd.background.fullscreen,
@@ -2983,8 +2982,10 @@ messagedialog.csd.background {
   messagedialog.csd.background.popup,
   messagedialog.csd.background.solid-csd {
     border-bottom-left-radius: 0;
-    border-bottom-right-radius: 0;
-    padding-bottom: 0; }
+    border-bottom-right-radius: 0; }
+
+.csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > box:not(.titlebar), .csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > grid, .csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > stack, .csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > paned, .csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > notebook, .csd.background:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-right):not(.tiled-bottom):not(.tiled-left):not(.popup):not(.solid-csd) > scrolledwindow {
+  margin-bottom: 8px; }
 
 headerbar.default-decoration button.titlebutton,
 .titlebar.default-decoration button.titlebutton {
