@@ -310,7 +310,7 @@
 // Titlebar circular buttons
 //
 @mixin draw_circle($c) {
-  background-image: radial-gradient(circle at 50%, $c, $c 65%, $header_bg 65%);
+  background-image: radial-gradient(circle at 50%, $c, $c 60%, $header_bg 65%);
 }
 
 //
