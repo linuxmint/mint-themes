@@ -1059,22 +1059,22 @@ windowcontrols {
       background-repeat: no-repeat;
       border-width: 0; }
     windowcontrols button.close {
-      background-image: radial-gradient(circle at 50%, #35A854, #35A854 65%, #222226 70%); }
+      background-image: radial-gradient(circle at 50%, #35A854, #35A854 60%, #222226 65%); }
       windowcontrols button.close, windowcontrols button.close:hover, windowcontrols button.close:active, windowcontrols button.close:backdrop {
         color: #FFFFFF; }
       windowcontrols button.close:backdrop {
-        background-image: radial-gradient(circle at 50%, #616166, #616166 65%, #222226 70%); }
+        background-image: radial-gradient(circle at 50%, #616166, #616166 60%, #222226 65%); }
       windowcontrols button.close:hover {
-        background-image: radial-gradient(circle at 50%, #3bbb5e, #3bbb5e 65%, #222226 70%); }
+        background-image: radial-gradient(circle at 50%, #3bbb5e, #3bbb5e 60%, #222226 65%); }
       windowcontrols button.close:active {
-        background-image: radial-gradient(circle at 50%, #2f954a, #2f954a 65%, #222226 70%); }
+        background-image: radial-gradient(circle at 50%, #2f954a, #2f954a 60%, #222226 65%); }
     windowcontrols button.maximize:backdrop, windowcontrols button.minimize:backdrop {
       color: #616166; }
     windowcontrols button.maximize:hover, windowcontrols button.maximize:hover:backdrop, windowcontrols button.minimize:hover, windowcontrols button.minimize:hover:backdrop {
       color: rgba(255, 255, 255, 0.87);
-      background-image: radial-gradient(circle at 50%, #4C4C50, #4C4C50 65%, #222226 70%); }
+      background-image: radial-gradient(circle at 50%, #4C4C50, #4C4C50 60%, #222226 65%); }
     windowcontrols button.maximize:active, windowcontrols button.maximize:active:backdrop, windowcontrols button.minimize:active, windowcontrols button.minimize:active:backdrop {
-      background-image: radial-gradient(circle at 50%, #949498, #949498 65%, #222226 70%); }
+      background-image: radial-gradient(circle at 50%, #949498, #949498 60%, #222226 65%); }
 
 headerbar,
 .titlebar:not(headerbar) {
