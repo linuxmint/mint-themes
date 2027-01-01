@@ -3021,6 +3021,9 @@ indicatorbin.badge.needs-attention > indicator { background: var(--accent-bg-col
 
 indicatorbin.badge.needs-attention > indicator > label { color: var(--accent-fg-color); }
 
+window { border-bottom-left-radius: 8px; border-bottom-right-radius: 8px; }
+window { border-top-left-radius: 8px; border-top-right-radius: 8px; }
+
 window.csd { box-shadow: 0 0 14px 5px RGB(0 0 0/15%), 0 0 5px 2px RGB(0 0 0/10%), 0 0 0 1px RGB(0 0 0/5%); margin: 0px; border-radius: var(--window-radius); outline: 1px solid RGB(255 255 255/7%); outline-offset: -1px; }
 
 @media (prefers-contrast: more) { window.csd { outline-color: RGB(255 255 255/30%); box-shadow: 0 0 14px 5px RGB(0 0 0/15%), 0 0 5px 2px RGB(0 0 0/10%), 0 0 0 1px RGB(0 0 0/80%); } }
