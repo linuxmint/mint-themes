@@ -1058,22 +1058,22 @@ windowcontrols {
       background-repeat: no-repeat;
       border-width: 0; }
     windowcontrols button.close {
-      background-image: radial-gradient(circle at 50%, #35A854, #35A854 65%, #EBEBED 65%); }
+      background-image: radial-gradient(circle at 50%, #35A854, #35A854 65%, #EBEBED 70%); }
       windowcontrols button.close, windowcontrols button.close:hover, windowcontrols button.close:active, windowcontrols button.close:backdrop {
         color: #FFFFFF; }
       windowcontrols button.close:backdrop {
-        background-image: radial-gradient(circle at 50%, #a9a9ab, #a9a9ab 65%, #EBEBED 65%); }
+        background-image: radial-gradient(circle at 50%, #a9a9ab, #a9a9ab 65%, #EBEBED 70%); }
       windowcontrols button.close:hover {
-        background-image: radial-gradient(circle at 50%, #3bbb5e, #3bbb5e 65%, #EBEBED 65%); }
+        background-image: radial-gradient(circle at 50%, #3bbb5e, #3bbb5e 65%, #EBEBED 70%); }
       windowcontrols button.close:active {
-        background-image: radial-gradient(circle at 50%, #2f954a, #2f954a 65%, #EBEBED 65%); }
+        background-image: radial-gradient(circle at 50%, #2f954a, #2f954a 65%, #EBEBED 70%); }
     windowcontrols button.maximize:backdrop, windowcontrols button.minimize:backdrop {
       color: #a9a9ab; }
     windowcontrols button.maximize:hover, windowcontrols button.maximize:hover:backdrop, windowcontrols button.minimize:hover, windowcontrols button.minimize:hover:backdrop {
       color: rgba(0, 0, 0, 0.87);
-      background-image: radial-gradient(circle at 50%, #FDFDFF, #FDFDFF 65%, #EBEBED 65%); }
+      background-image: radial-gradient(circle at 50%, #FDFDFF, #FDFDFF 65%, #EBEBED 70%); }
     windowcontrols button.maximize:active, windowcontrols button.maximize:active:backdrop, windowcontrols button.minimize:active, windowcontrols button.minimize:active:backdrop {
-      background-image: radial-gradient(circle at 50%, #909092, #909092 65%, #EBEBED 65%); }
+      background-image: radial-gradient(circle at 50%, #909092, #909092 65%, #EBEBED 70%); }
 
 headerbar,
 .titlebar:not(headerbar) {
